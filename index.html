@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PC Builder Hub helps you build, customize, and upgrade your computer.">
+  <title>PC Builder Hub | Build. Customize. Upgrade.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="PC Builder Hub home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img" aria-label="">
+            <rect x="8" y="7" width="48" height="37" rx="4"></rect>
+            <path d="M24 54h16M32 44v10M19 54h26"></path>
+            <path d="M32 15l3 3 4-1 2 4-2 3 2 4-4 2-3-2-4 2-2-4 2-3-2-4 4-2z"></path>
+            <circle cx="32" cy="25" r="4"></circle>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>PC Builder Hub</strong>
+          <span>Build <b>•</b> Customize <b>•</b> Upgrade</span>
+        </span>
+      </a>
+
+      <form class="search" role="search" action="#" method="get">
+        <label class="sr-only" for="site-search">Search the site</label>
+        <input id="site-search" type="search" placeholder="Search the site...">
+        <button type="submit" aria-label="Search">⌕</button>
+      </form>
+    </header>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="#build">Build a PC</a>
+      <a href="#components">Components</a>
+      <a href="#guides">Guides</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-glow"></div>
+          <div class="pc-case">
+            <div class="case-glass">
+              <div class="fan fan-one"></div>
+              <div class="fan fan-two"></div>
+              <div class="gpu"></div>
+              <div class="ram"></div>
+            </div>
+            <div class="case-front"></div>
+          </div>
+          <div class="hero-base"></div>
+        </div>
+        <div class="hero-content">
+          <h1 id="hero-title">Build a PC.</h1>
+          <p>Choose the right parts, check compatibility, and create a computer that fits your goals and budget.</p>
+          <a class="button button-primary" href="#build">Start Building <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <div class="content-grid">
+        <div class="main-column">
+          <section class="build-card panel" id="build">
+            <div class="build-visual" aria-hidden="true">
+              <div class="mini-tower">
+                <div class="mini-fan"></div>
+                <div class="mini-light"></div>
+              </div>
+            </div>
+            <div class="build-copy">
+              <h2>Build Your Custom PC</h2>
+              <p>Follow a simple step-by-step process to select your processor, graphics card, memory, storage, and more.</p>
+              <a class="button button-primary" href="#guides">Start Building</a>
+            </div>
+          </section>
+
+          <section class="panel components-panel" id="components">
+            <div class="section-heading">
+              <div>
+                <h2>Popular Components</h2>
+              </div>
+              <a class="text-link" href="#guides">Explore guides <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="component-grid">
+              <a class="component-card" href="#guides">
+                <span class="component-art cpu-art" aria-hidden="true"><span></span></span>
+                <strong>CPU</strong><small>Processing power</small>
+              </a>
+              <a class="component-card" href="#guides">
+                <span class="component-art gpu-art" aria-hidden="true"><span></span></span>
+                <strong>GPU</strong><small>Graphics performance</small>
+              </a>
+              <a class="component-card" href="#guides">
+                <span class="component-art ram-art" aria-hidden="true"><span></span></span>
+                <strong>RAM</strong><small>Fast multitasking</small>
+              </a>
+              <a class="component-card" href="#guides">
+                <span class="component-art storage-art" aria-hidden="true"><span></span></span>
+                <strong>Storage</strong><small>Room for your files</small>
+              </a>
+            </div>
+          </section>
+        </div>
+
+        <aside class="sidebar">
+          <section class="panel quick-links" id="guides">
+            <h2>Quick Links</h2>
+            <a href="#build">PC Build Guide <span>→</span></a>
+            <a href="#components">Component Selector <span>→</span></a>
+            <a href="#compatibility">Compatibility Check <span>→</span></a>
+            <a href="#upgrades">Upgrade Tips <span>→</span></a>
+          </section>
+
+          <section class="panel featured-card">
+            <p class="eyebrow">FEATURED COMPONENT</p>
+            <div class="featured-art" aria-hidden="true">
+              <div class="graphics-card">
+                <span class="gpu-fan"></span><span class="gpu-fan"></span>
+                <span class="gpu-label">GRAPHICS</span>
+              </div>
+            </div>
+            <h3>Graphics Card</h3>
+            <p>Learn what a GPU does.</p>
+            <a class="button button-outline" href="#components">Learn More</a>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-brand"><strong>PC Builder Hub</strong><span>Build • Customize • Upgrade</span></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="#build">Build a PC</a><a href="#components">Components</a><a href="#guides">Guides</a><a href="#about">About</a><a href="mailto:hello@pcbuilderhub.example">Contact</a>
+      </div>
+      <p>© 2026 PC Builder Hub. All Rights Reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
