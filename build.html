@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plan a custom PC with the PC Builder Hub step-by-step PC builder.">
+  <title>Build a PC | PC Builder Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="PC Builder Hub home">
+        <span class="brand-copy">
+          <strong>PC Builder Hub</strong>
+          <span>Build <b>•</b> Customize <b>•</b> Upgrade</span>
+        </span>
+      </a>
+      <form class="search" role="search" action="#" method="get">
+        <label class="sr-only" for="site-search">Search the site</label>
+        <input id="site-search" type="search" placeholder="Search the site...">
+        <button type="submit" aria-label="Search">⌕</button>
+      </form>
+    </header>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="build.html" aria-current="page">Build a PC</a>
+      <a href="components.html">Components</a>
+      <a href="index.html#guides">Guides</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section class="page-intro">
+        <p class="page-kicker">PLAN YOUR BUILD</p>
+        <h1>Build Your Custom PC</h1>
+        <p>Choose the parts that fit your goals and budget. Start with a balanced selection, then adjust each component to create a build that works for you.</p>
+      </section>
+
+      <section class="panel page-section">
+        <h2>How to Build a PC</h2>
+        <p>Follow these steps to plan a compatible computer before purchasing your parts.</p>
+        <div class="step-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>Choose a CPU</h3>
+            <p>The processor handles instructions and affects overall system performance.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Select a GPU</h3>
+            <p>The graphics card renders games, 3D scenes, and other visual workloads.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>Match the Platform</h3>
+            <p>Choose a motherboard, memory, and storage that work with your processor.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">04</span>
+            <h3>Finish the Build</h3>
+            <p>Choose a case, power supply, and cooling that fit the selected hardware.</p>
+          </article>
+        </div>
+      </section>
+
+      <div class="builder-layout">
+        <form class="panel builder-form" id="pc-builder">
+          <div>
+            <p class="page-kicker">COMPONENT SELECTOR</p>
+            <h2>Select Your Parts</h2>
+          </div>
+
+          <div class="builder-field">
+            <label for="cpu">Processor (CPU)</label>
+            <select id="cpu" name="cpu">
+              <option value="180" data-label="AMD Ryzen 5 7600">AMD Ryzen 5 7600 — $180</option>
+              <option value="260" data-label="AMD Ryzen 7 7700">AMD Ryzen 7 7700 — $260</option>
+              <option value="350" data-label="AMD Ryzen 7 7800X3D">AMD Ryzen 7 7800X3D — $350</option>
+            </select>
+            <small>Check the processor socket before choosing a motherboard.</small>
+          </div>
+
+          <div class="builder-field">
+            <label for="gpu">Graphics Card (GPU)</label>
+            <select id="gpu" name="gpu">
+              <option value="300" data-label="NVIDIA GeForce RTX 5060">NVIDIA GeForce RTX 5060 — $300</option>
+              <option value="430" data-label="NVIDIA GeForce RTX 5060 Ti 16GB">NVIDIA GeForce RTX 5060 Ti 16GB — $430</option>
+              <option value="550" data-label="AMD Radeon RX 9070">AMD Radeon RX 9070 — $550</option>
+            </select>
+            <small>Choose a GPU based on your games, resolution, and creative applications.</small>
+          </div>
+
+          <div class="builder-field">
+            <label for="motherboard">Motherboard</label>
+            <select id="motherboard" name="motherboard">
+              <option value="150" data-label="MSI B650 Gaming Plus WiFi">MSI B650 Gaming Plus WiFi — $150</option>
+              <option value="180" data-label="ASUS TUF Gaming B650-Plus">ASUS TUF Gaming B650-Plus — $180</option>
+              <option value="210" data-label="MSI X670E Gaming Plus WiFi">MSI X670E Gaming Plus WiFi — $210</option>
+            </select>
+            <small>Confirm the motherboard socket and memory support match your CPU and RAM.</small>
+          </div>
+
+          <div class="builder-field">
+            <label for="ram">Memory (RAM)</label>
+            <select id="ram" name="ram">
+              <option value="75" data-label="16GB DDR5 Memory">16GB DDR5 — $75</option>
+              <option value="105" data-label="32GB DDR5 Memory">32GB DDR5 — $105</option>
+              <option value="190" data-label="64GB DDR5 Memory">64GB DDR5 — $190</option>
+            </select>
+            <small>More memory helps with multitasking and demanding applications.</small>
+          </div>
+
+          <div class="builder-field">
+            <label for="storage">Storage</label>
+            <select id="storage" name="storage">
+              <option value="65" data-label="1TB NVMe SSD">1TB NVMe SSD — $65</option>
+              <option value="110" data-label="2TB NVMe SSD">2TB NVMe SSD — $110</option>
+              <option value="180" data-label="4TB NVMe SSD">4TB NVMe SSD — $180</option>
+            </select>
+          </div>
+
+          <div class="builder-field">
+            <label for="psu">Power Supply</label>
+            <select id="psu" name="psu">
+              <option value="85" data-label="650W 80+ Gold PSU">650W 80+ Gold — $85</option>
+              <option value="105" data-label="750W 80+ Gold PSU">750W 80+ Gold — $105</option>
+              <option value="145" data-label="850W 80+ Gold PSU">850W 80+ Gold — $145</option>
+            </select>
+            <small>Choose enough wattage for your CPU and graphics card.</small>
+          </div>
+
+          <div class="builder-field">
+            <label for="case">PC Case</label>
+            <select id="case" name="case">
+              <option value="75" data-label="Airflow Mid-Tower Case">Airflow Mid-Tower Case — $75</option>
+              <option value="110" data-label="Tempered Glass RGB Case">Tempered Glass RGB Case — $110</option>
+              <option value="150" data-label="Premium Full-Tower Case">Premium Full-Tower Case — $150</option>
+            </select>
+          </div>
+
+          <div class="builder-field">
+            <label for="cooler">CPU Cooling</label>
+            <select id="cooler" name="cooler">
+              <option value="0" data-label="Included CPU Cooler">Included CPU Cooler — $0</option>
+              <option value="40" data-label="Tower Air Cooler">Tower Air Cooler — $40</option>
+              <option value="110" data-label="240mm Liquid Cooler">240mm Liquid Cooler — $110</option>
+            </select>
+          </div>
+
+          <div class="builder-actions">
+            <button class="button button-primary" type="button" id="reset-build">Reset Build</button>
+            <a class="button-secondary" href="components.html">Explore Components</a>
+          </div>
+        </form>
+
+        <aside class="panel builder-summary" aria-live="polite">
+          <p class="page-kicker">YOUR BUILD</p>
+          <h2>Estimated Total</h2>
+          <p class="builder-total" id="build-total">$930</p>
+          <ul class="builder-list" id="build-list">
+            <li><span>CPU</span><span>$180</span></li>
+            <li><span>GPU</span><span>$300</span></li>
+            <li><span>Motherboard</span><span>$150</span></li>
+            <li><span>RAM</span><span>$75</span></li>
+            <li><span>Storage</span><span>$65</span></li>
+            <li><span>Power Supply</span><span>$85</span></li>
+            <li><span>Case</span><span>$75</span></li>
+            <li><span>Cooling</span><span>$0</span></li>
+          </ul>
+          <p class="builder-note">Example prices are estimates for this demo and may change. The total does not include tax, shipping, or operating system costs. Check compatibility before buying.</p>
+        </aside>
+      </div>
+
+      <section class="panel page-section">
+        <h2>Before You Buy</h2>
+        <p>Review these compatibility points before ordering your components.</p>
+        <div class="component-detail-grid">
+          <article class="component-detail-card">
+            <h3>CPU and Motherboard</h3>
+            <p>Make sure the processor socket and motherboard chipset support each other.</p>
+          </article>
+          <article class="component-detail-card">
+            <h3>RAM and Motherboard</h3>
+            <p>Check the supported memory generation, capacity, and speed.</p>
+          </article>
+          <article class="component-detail-card">
+            <h3>GPU and Case</h3>
+            <p>Check graphics card length, case clearance, and available expansion slots.</p>
+          </article>
+          <article class="component-detail-card">
+            <h3>Power Supply</h3>
+            <p>Confirm the PSU has enough wattage and the correct power connectors.</p>
+          </article>
+          <article class="component-detail-card">
+            <h3>Cooling</h3>
+            <p>Check cooler height, radiator support, and case airflow.</p>
+          </article>
+          <article class="component-detail-card">
+            <h3>Storage</h3>
+            <p>Confirm the motherboard has the M.2 or SATA connections you need.</p>
+          </article>
+        </div>
+        <div class="page-callout">This selector is a planning tool, not an automatic compatibility checker. Verify each component against the manufacturers' specifications before purchasing.</div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-brand"><strong>PC Builder Hub</strong><span>Build • Customize • Upgrade</span></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="build.html">Build a PC</a><a href="components.html">Components</a><a href="index.html#guides">Guides</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
+      </div>
+      <p>© 2026 PC Builder Hub.</p>
+    </footer>
+  </div>
+
+  <script>
+    const builder = document.getElementById('pc-builder');
+    const totalOutput = document.getElementById('build-total');
+    const listOutput = document.getElementById('build-list');
+    const resetButton = document.getElementById('reset-build');
+    const labels = {
+      cpu: 'CPU',
+      gpu: 'GPU',
+      motherboard: 'Motherboard',
+      ram: 'RAM',
+      storage: 'Storage',
+      psu: 'Power Supply',
+      case: 'Case',
+      cooler: 'Cooling'
+    };
+
+    function updateBuild() {
+      let total = 0;
+      listOutput.innerHTML = '';
+
+      Object.keys(labels).forEach((id) => {
+        const select = document.getElementById(id);
+        const option = select.options[select.selectedIndex];
+        const price = Number(option.value);
+        total += price;
+
+        const item = document.createElement('li');
+        const name = document.createElement('span');
+        const amount = document.createElement('span');
+        name.textContent = labels[id];
+        amount.textContent = '$' + price.toLocaleString('en-US');
+        item.append(name, amount);
+        listOutput.appendChild(item);
+      });
+
+      totalOutput.textContent = '$' + total.toLocaleString('en-US');
+    }
+
+    builder.addEventListener('change', updateBuild);
+    resetButton.addEventListener('click', () => {
+      builder.reset();
+      updateBuild();
+    });
+
+    updateBuild();
+  </script>
+</body>
+</html>
