@@ -60,7 +60,6 @@ a {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 16px;
 }
 
 .brand-copy {
@@ -749,7 +748,6 @@ main {
 }
 
 .page-intro p {
-  max-width: 720px;
   margin: 0;
   color: #e8dfe0;
 }
